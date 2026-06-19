@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramya R.S | AI/ML Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Ramya R.S, an AI/ML Engineering student specializing in machine learning, deep learning, NLP, and open-source contributions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Ramya<span>.AI</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section-padding">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <h2 class="greeting">Hello, I'm</h2>
+                <h1 class="name">Ramya R.S</h1>
+                <div class="typewriter-container">
+                    <h3 class="typewriter-text"><span id="typewriter"></span><span class="cursor">|</span></h3>
+                </div>
+                <p class="hero-desc">AI/ML Engineering student passionate about deep learning, NLP, and building robust ML systems. Open Source Contributor.</p>
+                
+                <div class="social-links">
+                    <a href="https://github.com/ramyars466" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/ramya-r-s-a12a2a327" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:ramyars066@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+917204085650" class="social-icon" aria-label="Phone" title="+91 7204085650"><i class="fas fa-phone-alt"></i></a>
+                </div>
+                
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="Ramya%20R.S-AI_ML-RESUME.pdf" download class="btn btn-secondary">Download Resume <i class="fas fa-download"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-image reveal delay-1">
+                <img src="portfolio.jpeg" alt="Ramya R.S Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text glass-card reveal">
+                    <h3>Professional Summary</h3>
+                    <p>I am an ambitious AI/ML Engineer focused on building scalable, production-ready machine learning systems and advancing open-source AI infrastructure. My expertise spans deep learning, NLP, and distributed system design.</p>
+                    <p>I architected <strong>Trainite</strong>, a modular config-driven language model training toolkit on PyTorch-Ignite, and have successfully merged production-quality PRs into the core PyTorch-Ignite codebase through rigorous maintainer review cycles.</p>
+                    <p>Driven by a passion for scalable AI, I bring a solid foundation in Python, PyTorch, MLOps, FastAPI, and Cloud Native deployment (Docker/Kubernetes). I excel at taking complex ML research and deploying it as robust, optimized, end-to-end applications.</p>
+                    
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Bangalore, Karnataka</p>
+                        <p><i class="fas fa-envelope"></i> ramyars066@gmail.com</p>
+                        <p><i class="fas fa-phone-alt"></i> +91 7204085650</p>
+                    </div>
+                </div>
+                
+                <div class="education glass-card reveal delay-1">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4 class="degree">Bachelor of Engineering in Artificial Intelligence & Machine Learning</h4>
+                        <p class="institution">Sir M Visvesvaraiah Institute of Technology (VTU)</p>
+                        <span class="date">August 2023 – May 2027</span>
+                        <ul class="edu-stats">
+                            <li><i class="fas fa-star"></i> Current CGPA: 9.438/10</li>
+                            <li><i class="fas fa-check-circle"></i> Class 12: 94.83%</li>
+                            <li><i class="fas fa-check-circle"></i> Class 10: 97.44%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+            <div class="skills-grid">
+                
+                <div class="skill-category glass-card reveal">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Languages & Tools</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">C++ / Java</span>
+                        <span class="tag">SQL / PostgreSQL</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Git / GitHub</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal delay-1">
+                    <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Deep Learning & ML</h3>
+                    <div class="tags">
+                        <span class="tag">PyTorch & TF</span>
+                        <span class="tag">PyTorch-Ignite</span>
+                        <span class="tag">XGBoost & LightGBM</span>
+                        <span class="tag">Transformer</span>
+                        <span class="tag">LSTM / GRU</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal delay-2">
+                    <div class="skill-icon"><i class="fas fa-robot"></i></div>
+                    <h3>AI, NLP & GenAI</h3>
+                    <div class="tags">
+                        <span class="tag">LLMs & Fine-Tuning</span>
+                        <span class="tag">RAG Pipelines</span>
+                        <span class="tag">Prompt Engineering</span>
+                        <span class="tag">Natural Language Und.</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal">
+                    <div class="skill-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Computer Vision</h3>
+                    <div class="tags">
+                        <span class="tag">Image Classification</span>
+                        <span class="tag">CNNs</span>
+                        <span class="tag">Feature Extraction</span>
+                        <span class="tag">Anomaly Detection</span>
+                        <span class="tag">OpenCV</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal delay-1">
+                    <div class="skill-icon"><i class="fas fa-square-root-alt"></i></div>
+                    <h3>Mathematical Foundations</h3>
+                    <div class="tags">
+                        <span class="tag">Linear Algebra</span>
+                        <span class="tag">Probability & Stats</span>
+                        <span class="tag">Optimization Theory</span>
+                        <span class="tag">Numerical Methods</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal delay-2">
+                    <div class="skill-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Research & Experiments</h3>
+                    <div class="tags">
+                        <span class="tag">Experiment Design</span>
+                        <span class="tag">Ablation Studies</span>
+                        <span class="tag">Hypothesis Testing</span>
+                        <span class="tag">Reproducible Research</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal">
+                    <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
+                    <h3>Algorithms & Data Science</h3>
+                    <div class="tags">
+                        <span class="tag">Dynamic Programming</span>
+                        <span class="tag">Graph Algorithms</span>
+                        <span class="tag">Pandas / NumPy</span>
+                        <span class="tag">Feature Engineering</span>
+                        <span class="tag">Power BI</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal delay-1">
+                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <h3>MLOps & Infrastructure</h3>
+                    <div class="tags">
+                        <span class="tag">Docker</span>
+                        <span class="tag">MLflow / W&B</span>
+                        <span class="tag">CI/CD (GitHub Actions)</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">GCP / Cloud Native</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section-padding">
+        <div class="container">
+            <h2 class="section-title">Experience & <span>Contributions</span></h2>
+            
+            <div class="timeline">
+                <div class="timeline-block reveal">
+                    <div class="timeline-bullet"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="exp-header">
+                            <h3>Open Source Contributor</h3>
+                            <span class="exp-date">2025 – Present</span>
+                        </div>
+                        <h4 class="exp-subtitle">GSoC 2026 Applicant & PyTorch Ignite Contributor | <span class="highlight">NumFOCUS</span></h4>
+                        <ul class="exp-list">
+                            <li>Submitted a GSoC 2026 proposal to the NumFOCUS / PyTorch-Ignite organization for the Trainite Language Model Training Toolbox project.</li>
+                            <li>Merged 3 pull requests into the PyTorch-Ignite codebase (PR #3584, #3590, #3594) focusing on typing improvements and code cleanup.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-block reveal">
+                    <div class="timeline-bullet"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="exp-header">
+                            <h3>Contributor / Mentee</h3>
+                            <span class="exp-date">May 2026 – Present</span>
+                        </div>
+                        <h4 class="exp-subtitle">GSSoC 2026 | <span class="highlight">GirlScript Foundation</span></h4>
+                        <ul class="exp-list">
+                            <li>Selected as a Contributor/Mentee for GSSoC 2026, one of India's largest open-source programs with 50,000+ participants.</li>
+                            <li>Contributing to registered open-source projects under mentor guidance, focused on ML/Python ecosystems.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            
+            <div class="project-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card glass-card reveal">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Trainite</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/ramyars466/trainite-prototype" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-subtitle">Modular Language Model Training Toolkit (GSoC 2026 Prototype)</p>
+                        <p class="project-desc">Designed and built a config-driven modular training framework for language models on top of PyTorch-Ignite. Features dynamic registry-based loading of datasets and models (Transformer, LSTM, GRU) via YAML, and a comprehensive CLI interface for training and evaluation.</p>
+                        <div class="project-tech">
+                            <span>PyTorch</span>
+                            <span>Transformer</span>
+                            <span>Docker</span>
+                            <span>YAML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card reveal delay-1">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>FraudNexus AI</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/ramyars466/FraudNexus" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                                <a href="https://fraud-nexus.vercel.app" target="_blank" class="icon-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-subtitle">Real-Time Credit Card Fraud Detection</p>
+                        <p class="project-desc">Full-stack real-time fraud detection system using a synchronized dual-model pipeline (XGBoost & CatBoost). Features a live transaction streaming FastAPI backend and a React dashboard with PCA Biometrics Radar and Nexus Graph visualization.</p>
+                        <div class="project-tech">
+                            <span>FastAPI</span>
+                            <span>React</span>
+                            <span>XGBoost</span>
+                            <span>CatBoost</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card reveal delay-2">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>DCR Twin</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/ramyars466/dcr_twin_backend" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                                <a href="https://dcrtwinbackend-1ramyars.streamlit.app" target="_blank" class="icon-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-subtitle">AI-Driven Credit Risk Assessment System</p>
+                        <p class="project-desc">Architected an end-to-end ML pipeline for creditworthiness evaluation achieving 94% precision and 89% recall. Developed an interactive Streamlit dashboard with real-time predictions and SHAP-based explainability.</p>
+                        <div class="project-tech">
+                            <span>Scikit-Learn</span>
+                            <span>Streamlit</span>
+                            <span>PostgreSQL</span>
+                            <span>SHAP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card reveal">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>CredAI</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/ramyars466/CredAI-clean" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                                <a href="https://huggingface.co/spaces/ramyars/credai-demo" target="_blank" class="icon-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-subtitle">AI Video-Based Loan Onboarding System</p>
+                        <p class="project-desc">Automates loan KYC with an AI video onboarding flow in under 3 minutes. Seamlessly verifies identity, captures customer data, scores risk using LightGBM, detects fraud via DeepFace, and generates instant loan offers.</p>
+                        <div class="project-tech">
+                            <span>FastAPI</span>
+                            <span>DeepFace</span>
+                            <span>LightGBM</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass-card reveal delay-1">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>SpectraShield</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/ramyars466/localaether" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                                <a href="https://spectrashield.vaishnavithamma.workers.dev/" target="_blank" class="icon-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-subtitle">Dual-Engine Hyperspectral Anomaly Detection System</p>
+                        <p class="project-desc">Web-based hyperspectral anomaly detection tool that processes images and identifies anomalous pixels using a dual-engine fusion pipeline. Fully unsupervised and delivers &lt;3s inference globally via Cloudflare Workers.</p>
+                        <div class="project-tech">
+                            <span>Cloudflare Workers</span>
+                            <span>Node.js</span>
+                            <span>Python</span>
+                            <span>Unsupervised ML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-card reveal delay-2">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>DocuMind</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/ramyars466/rag" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                                <a href="http://51.21.201.21:5173" target="_blank" class="icon-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-subtitle">AI-Powered Document Analysis (RAG)</p>
+                        <p class="project-desc">Transforms static PDFs and web pages into conversational knowledge bases. Built with an enterprise-grade RAG architecture, powered by LangChain, local sentence-transformers, ChromaDB, and Groq.</p>
+                        <div class="project-tech">
+                            <span>LangChain</span>
+                            <span>ChromaDB</span>
+                            <span>FastAPI</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card glass-card reveal delay-1">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>HeatShield</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/ramyars466/heatshield" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <p class="project-subtitle">AI-Powered Heatwave Survival System</p>
+                        <p class="project-desc">A comprehensive early warning system predicting extreme heatwaves. Uses a Random Forest Classifier to calculate real-time risk scores and dynamically maps the nearest hospitals and cooling centers.</p>
+                        <div class="project-tech">
+                            <span>Scikit-Learn</span>
+                            <span>FastAPI</span>
+                            <span>React</span>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section-padding">
+        <div class="container">
+            <h2 class="section-title">Awards & <span>Certifications</span></h2>
+            
+            <div class="achievements-grid">
+                <div class="glass-card achievement-card reveal">
+                    <div class="achieve-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="achieve-text">
+                        <h4>Top 5% Distinction</h4>
+                        <p>NPTEL Predictive Modelling (Supervised and Unsupervised Learning) Certification.</p>
+                    </div>
+                </div>
+                
+                <div class="glass-card achievement-card reveal delay-1">
+                    <div class="achieve-icon"><i class="fas fa-award"></i></div>
+                    <div class="achieve-text">
+                        <h4>Academic Excellence</h4>
+                        <p>Secured CGPA 9.438/10 in B.E. AI & ML (VTU), with 94.83% in Class 12.</p>
+                    </div>
+                </div>
+                
+                <div class="glass-card achievement-card reveal delay-2">
+                    <div class="achieve-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="achieve-text">
+                        <h4>Competitive Programming</h4>
+                        <p>Solved 100+ problems on LeetCode spanning Arrays, Trees, Graphs, DP, and core DSA.</p>
+                    </div>
+                </div>
+                
+                <div class="glass-card achievement-card reveal">
+                    <div class="achieve-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="achieve-text">
+                        <h4>Certifications</h4>
+                        <p>Data Structures & Algorithms (Infosys), SQL & PostgreSQL (Udemy), Full Stack Web Development.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container text-center reveal">
+            <h2 class="section-title">Let's <span>Connect</span></h2>
+            <p class="contact-desc">I'm currently looking for new opportunities, collaborations, and open-source projects. My inbox is always open!</p>
+            
+            <a href="mailto:ramyars066@gmail.com" class="btn btn-primary contact-btn">Say Hello <i class="fas fa-paper-plane"></i></a>
+            
+            <div class="contact-links mt-4">
+                <a href="https://github.com/ramyars466" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/ramya-r-s-a12a2a327" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Ramya R.S. Built with passion and code.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
